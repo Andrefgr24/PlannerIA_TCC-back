@@ -1,0 +1,32 @@
+# Dependências e builds
+node_modules/
+dist/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Uploads de usuários (mantém estrutura de pastas com .gitkeep)
+apitcc/backend/uploads/ged/*
+apitcc/backend/uploads/listas/*
+apitcc/backend/uploads/temp/*
+uploads/ged/*
+uploads/listas/*
+uploads/temp/*
+!**/uploads/**/.gitkeep
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editores e SO
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
